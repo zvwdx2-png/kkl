@@ -137,4 +137,4 @@ Python – JavaScript – TypeScript – Java – C#
 
 
 
-client.login(process.env.token);
+client.login(process.env.MTU1NTYwNTQyNTY5MTI5NTkxNQ.GjdTGG.gewrxDnyBvjiRWDuN2Xa4jP_uapBznFPMNsTQw);
